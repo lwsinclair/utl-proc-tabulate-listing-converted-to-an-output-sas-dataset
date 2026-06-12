@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_odstab_macro",
+  "source_file": "utl-proc-tabulate-listing-converted-to-an-output-sas-dataset.sas",
+  "source_blob_sha": "08da1f054cfd8cbce09e22869bf5c041c88eff89",
+  "source_commit": "0df14157e5a26f95f666c4840f34295f07d88f71",
+  "tier": "real_data",
+  "notes": "Inline implementation of the %utl_odstab macro from the repo. Uses proc printto to capture PROC TABULATE listing to a file, then parses the pipe-delimited output back into a structured SAS dataset. Macro inlined (original uses %inc from local path). OPTIONS FORMCHAR restored before proc printto reset (Jenner parser requirement). Mock bweight data."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_tabulate_bweight",
+  "source_file": "utl-proc-tabulate-listing-converted-to-an-output-sas-dataset.sas",
+  "source_blob_sha": "08da1f054cfd8cbce09e22869bf5c041c88eff89",
+  "source_commit": "0df14157e5a26f95f666c4840f34295f07d88f71",
+  "tier": "real_data",
+  "notes": "PROC TABULATE demo from the 'input' section. Uses sashelp.bweight schema with mock inline data (sashelp.bweight not available on Jenner). Shows percent quantiles and min/max statistics by Married status and Boy indicator."
+}

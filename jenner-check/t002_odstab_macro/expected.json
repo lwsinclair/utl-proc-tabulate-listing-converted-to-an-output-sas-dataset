@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T09:45:30.992359+00:00",
+  "_captured_run_id": "r_019ebb3818a178f09ce4752afd8466d5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TABULATE",
+    "NOTE: Read 30 rows from _tmp1_.",
+    "NOTE: Wrote havMap (10 rows, 6 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

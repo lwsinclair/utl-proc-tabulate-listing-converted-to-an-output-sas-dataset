@@ -1,0 +1,14 @@
+PROC TABULATE listing converted to SAS dataset
+
+  Obs  MARRIED  STATS  GIRL_MOMWGT    GIRL_BABYWGT  BOY_MOMWGT  BOY_BABYWGT
+    1        0  MIN             -5            2400           8         3400
+    2        0  P10           -3.5            2600        10.1         3490
+    3        0  MEAN   6.666666667  3033.333333333        16.5         3750
+    4        0  P90             16            3450        22.9         4010
+    5        0  MAX             20            3600          25         4100
+    6        1  MIN             -3            2600           5         3200
+    7        1  P10           -1.5            2800         7.1         3350
+    8        1  MEAN   8.833333333  3283.333333333          15         3725
+    9        1  P90             19            3750        24.1         4080
+   10        1  MAX             22            3900          28         4200
+

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T09:45:18.214178Z",
+  "_captured_run_id": "r_019ebb2867647593aa67c44a658d9510",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TABULATE",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: Wrote bweight (20 rows, 5 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

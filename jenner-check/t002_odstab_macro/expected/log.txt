@@ -1,0 +1,40 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA bweight
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote bweight (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Fileref _TMP1_ assigned to /tmp/work/work/de31dfa9-46b9-41eb-874c-89e58a346dd0/_tmp1_.txt.
+NOTE: Option LS changed to MAX.
+NOTE: Option PS changed to 32756.
+NOTE: Option FORMCHAR changed to |.
+NOTE: PROC TABULATE
+NOTE: Option FORMCHAR changed to |----|+|---+=|-/\<>*.
+NOTE: DATA _listing_
+
+NOTE: Reading from fileref _tmp1_ (work/de31dfa9-46b9-41eb-874c-89e58a346dd0/_tmp1_.txt)
+
+NOTE: Read 30 rows from _tmp1_.
+NOTE: Wrote _listing_ (30 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Fileref _TMP1_ cleared.
+NOTE: DATA havMap
+
+
+NOTE: Read 30 rows from _listing_.
+NOTE: Wrote havMap (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=havMap
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
